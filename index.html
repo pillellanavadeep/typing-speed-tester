@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snappy - Typing Speed Tester</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>⚡ Snappy</h1>
+            <p>Test your typing speed and accuracy in real-time.</p>
+        </header>
+
+        <!-- Stats Panel -->
+        <section class="stats-container">
+            <div class="stat-box">Time: <span id="timer">0s</span></div>
+            <div class="stat-box">WPM: <span id="wpm">0</span></div>
+            <div class="stat-box">Accuracy: <span id="accuracy">100%</span></div>
+        </section>
+
+        <!-- The Text Display Area -->
+        <section id="text-display" class="text-display"></section>
+
+        <!-- Input Area -->
+        <textarea id="text-input" placeholder="Click here and start typing to begin the test..." autofocus></textarea>
+
+        <!-- Reset Button -->
+        <button id="reset-btn">Restart Test</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

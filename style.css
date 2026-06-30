@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background-color: #0f172a; /* Sleek dark theme slate gray */
+    color: #e2e8f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 750px;
+    width: 100%;
+    background: #1e293b;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #38bdf8; /* Electric Blue Accent */
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #94a3b8;
+}
+
+/* Stats Styling */
+.stats-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.stat-box {
+    flex: 1;
+    background: #334155;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #f1f5f9;
+}
+
+/* Typing Text Box styling */
+.text-display {
+    background: #0f172a;
+    padding: 25px;
+    border-radius: 8px;
+    font-size: 1.25rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+    user-select: none; /* Prevents selecting and cheating */
+}
+
+/* Letter State Classes (Manipulated via JavaScript) */
+.char-correct {
+    color: #10b981; /* Emerald Green */
+    background-color: rgba(16, 185, 129, 0.1);
+}
+
+.char-incorrect {
+    color: #ef4444; /* Vivid Red */
+    background-color: rgba(239, 68, 68, 0.1);
+    text-decoration: underline;
+}
+
+.char-current {
+    color: #38bdf8;
+    border-left: 2px solid #38bdf8; /* Simulated blinking text cursor */
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% { border-color: transparent; }
+}
+
+/* Text Input Styling */
+textarea {
+    width: 100%;
+    height: 120px;
+    background: #334155;
+    border: 2px solid #475569;
+    border-radius: 8px;
+    color: #f1f5f9;
+    padding: 15px;
+    font-size: 1.1rem;
+    line-height: 1.5;
+    resize: none;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+textarea:focus {
+    border-color: #38bdf8;
+}
+
+/* Restart Button */
+button {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    background: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 12px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.1s ease, background 0.2s ease;
+}
+
+button:hover {
+    background: #7dd3fc;
+}
+
+button:active {
+    transform: scale(0.98);
+}
